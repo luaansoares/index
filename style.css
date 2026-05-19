@@ -1,0 +1,56 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    max-width: 100%;
+    min-width: 99%;
+    height: 946px;
+    background-color: rgb(1, 10, 39);
+    
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    max-width: 500px;
+    max-height: 500px;
+}
+
+#txt_inicial{
+    margin: 10px;
+    
+
+    h1{
+        font-size: 100px;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    h2{
+        font-size: 50px;
+        color: white;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        font-size: 25px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
+    a:hover{
+        text-decoration: underline;
+    }
+}
+
+
